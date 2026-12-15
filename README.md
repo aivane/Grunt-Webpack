@@ -1,3 +1,18 @@
+# Run webpack with the `prod` target
+
+Integrate webpack into your grunt build process
+
+## Table of contents
+
+- [Both Tasks](#both-tasks)
+- [Webpack Task](#webpack-task)
+- [Webpack-dev-server Task](#webpack-dev-server-task)
+- [Webpack](#webpack)
+- [Webpack-dev-server](#webpack-dev-server)
+- [Circular reference detected (.plugins)](#circular-reference-detected-plugins)
+
+---
+
 [![npm][npm]][npm-url]
 
 <div align="center">
@@ -15,7 +30,7 @@
 
 <h2 align="center">Requirements</h2>
 
-- `webpack` version 5 
+- `webpack` version 5
 - (optional) `webpack-dev-server` version 5
 - Node.js 18.19.0 or newer
 
@@ -155,7 +170,6 @@ module.exports = function (grunt) {
 On the command line you can then do the following.
 
 ```bash
-# Run webpack with the `prod` target
 > NODE_ENV='production' grunt webpack:prod
 
 # Run webpack with the `dev` target
@@ -328,3 +342,11 @@ module.exports = function (grunt) {
 [webpack-start]: https://webpack.js.org/guides/get-started/
 [npm]: https://img.shields.io/npm/v/grunt-webpack.svg
 [npm-url]: https://npmjs.com/package/grunt-webpack
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.

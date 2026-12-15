@@ -1,26 +1,31 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+## Supported versions
 
-grunt-webpack encourages users to upgrade to the [latest version](https://github.com/danez/grunt-webpack/releases).
+The default branch and the latest release receive fixes. Older tags are
+supported as time allows.
 
-Only the latest released version of grunt-webpack is actively supported. When reporting bugs or security issues, we encourage you to first upgrade to the latest version and confirm that the problem still exists.
+## Reporting a vulnerability
 
-We patch bugs and security relevant issues in the latest version and recommend upgrading. grunt-webpack goes to great length to ensure backwards compatibility so upgrading is almost always painless.
+Use GitHub's private report form: **Security → Report a vulnerability** on this
+repository. Please do not open a public issue first.
 
-We will backport security fixes if needed to the last 4 previous major versions.
+Include:
 
-| Version | Supported          |
-| ------- | ------------------ |
-| [v8](https://github.com/danez/grunt-webpack/releases) | :white_check_mark: |
-| [v7](https://github.com/danez/grunt-webpack/releases) | :white_check_mark: |
-| [v6](https://github.com/danez/grunt-webpack/releases) | :white_check_mark: |
-| [v5](https://github.com/danez/grunt-webpack/releases) | :white_check_mark: |
-| [v4](https://github.com/danez/grunt-webpack/releases) | :white_check_mark: |
-| v3 or older   | :x:                |
+- the affected version, tag or commit
+- steps to reproduce, ideally a minimal case
+- the impact you expect
+- a suggested fix if you have one
 
-## Reporting a Vulnerability
+## What to expect
 
-Security vulnerabilities should be reported by drafting a [Security Advisory](https://github.com/danez/grunt-webpack/security/advisories/new) directly on github or through [Tidelift](https://tidelift.com/docs/security).
+- acknowledgement within three working days
+- an assessment and a rough timeline within ten working days
+- credit in the advisory, unless you ask to stay anonymous
 
-You can also reach out to the maintainer directly at Keybase `@danez_gh` or Matrix `@danez_gh:matrix.org`
+## Scope
+
+This policy covers the code in this repository. Vulnerabilities in dependencies
+belong in the projects that ship them.
+
+Maintained by [@aivane](https://github.com/aivane). Last reviewed 2026.
